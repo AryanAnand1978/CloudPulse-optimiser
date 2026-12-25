@@ -1,0 +1,26 @@
+﻿# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Node / Frontend
+node_modules/
+dist/
+dist-ssr/
+*.local
+*.log
+
+# Reports & Databases
+*.pdf
+*.docx
+*.db
+*.sqlite*
+
+# Environment & IDE
+.env
+.env.*
+.vscode/
+.idea/
+.DS_Store
